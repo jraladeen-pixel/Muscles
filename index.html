@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-g="m">
+<head>
+<meta charset="utf-8">
+<title>MuscleMap 3D</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MuscleMap">
+<meta name="theme-color" content="#090a12">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="top"><h1 id="ttl"></h1><span class="hint" id="hint"></span></div>
+  <div class="pills"><div class="pill" id="pView"></div><div class="pill" id="pMode"></div></div>
+</header>
+<main id="stage"><canvas id="cv"></canvas><div class="tip">Drag to rotate · pinch to zoom · tap a muscle</div></main>
+<section id="panel" hidden></section>
+<nav id="nav"></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
